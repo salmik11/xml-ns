@@ -1,22 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <SHOP>
 
-<SHOPITEM id="22710"><NAME>Dell UltraSharp U2412Mc 24" FHD IPS</NAME><SHORT_DESCRIPTION>&lt;p&gt;&lt;strong&gt;24" LED IPS FullHD&lt;/strong&gt; (1920x1080px), 16:9, Odezva: 8ms, &lt;strong&gt;VGA, DVI, DisplayPort&lt;br /&gt;&lt;/strong&gt;&lt;/p&gt;</SHORT_DESCRIPTION><DESCRIPTION>&lt;p&gt;&lt;img src='https://cdn.myshoptet.com/usr/www.goldpc.cz/user/documents/upload/aaa-stav-A.png' alt="aaa-stav-A" /&gt;&lt;/p&gt;</DESCRIPTION><MANUFACTURER>Dell</MANUFACTURER><WARRANTY>24 měsíců</WARRANTY><CATEGORIES><DEFAULT_CATEGORY id="864">MONITORY</DEFAULT_CATEGORY></CATEGORIES><IMAGES><IMAGE description="download (21)">https://cdn.myshoptet.com/usr/www.goldpc.cz/user/shop/orig/22710_download--21.jpg?6931fd8b</IMAGE><IMAGE description="download (22)">https://cdn.myshoptet.com/usr/www.goldpc.cz/user/shop/orig/22710-1_download--22.jpg?6931fd8c</IMAGE><IMAGE description="download (23)">https://cdn.myshoptet.com/usr/www.goldpc.cz/user/shop/orig/22710-2_download--23.jpg?6931fd8f</IMAGE><IMAGE description="download (24)">https://cdn.myshoptet.com/usr/www.goldpc.cz/user/shop/orig/22710-3_download--24.jpg?6931fd91</IMAGE></IMAGES><INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME>Stav zboží</NAME><VALUE>Repasované</VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME>Úhlopříčka displeje</NAME><VALUE>24"</VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME>Rozlišení displeje</NAME><VALUE>FullHD IPS 1920x1080</VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME>Balení</NAME><VALUE>monitor, 230V napájecí kabel</VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
-    <CODE>10943</CODE>
-
-
-<VAT>21</VAT>
-                    <PRICE_VAT>2050</PRICE_VAT>
-            
-    
-    <PRICE_VAT_B2B>1710</PRICE_VAT_B2B><STOCK>
-                        <AMOUNT>1</AMOUNT>
-                            </STOCK>
-
-
-    </SHOPITEM>
-
-
 <SHOPITEM id="20302"><NAME>Eizo FlexScan EV2316W</NAME><SHORT_DESCRIPTION>&lt;p&gt;&lt;span&gt;23 palců, &lt;strong&gt;FullHD IPS 1920x1080px&lt;/strong&gt;, DisplayPort, DVI, VGA. &lt;span style="background-color: #ffff00;"&gt;&lt;strong&gt;Nový kus včetně originálního balení.&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;</SHORT_DESCRIPTION><DESCRIPTION>&lt;p&gt;&lt;img src='https://cdn.myshoptet.com/usr/www.goldpc.cz/user/documents/upload/stavyproduktu_goldpc-01.png' alt="stavyproduktu_goldpc-01" /&gt;&lt;/p&gt;
 &lt;h3&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/h3&gt;</DESCRIPTION><MANUFACTURER>EIZO</MANUFACTURER><WARRANTY>24 měsíců</WARRANTY><CATEGORIES><DEFAULT_CATEGORY id="864">MONITORY</DEFAULT_CATEGORY></CATEGORIES><IMAGES><IMAGE description="7477 eizo flexscan ev2316w">https://cdn.myshoptet.com/usr/www.goldpc.cz/user/shop/orig/20302_7477-eizo-flexscan-ev2316w.png?66731d6e</IMAGE><IMAGE description="EV2316W 03">https://cdn.myshoptet.com/usr/www.goldpc.cz/user/shop/orig/20302_ev2316w-03.jpg?66731d54</IMAGE></IMAGES><INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME>Stav zboží</NAME><VALUE>Repasované</VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME>Úhlopříčka displeje</NAME><VALUE>23"</VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME>Rozlišení displeje</NAME><VALUE>FullHD 1920x1080</VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME>Balení</NAME><VALUE>monitor, 230V napájecí kabel</VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS><CODE>10140</CODE>
